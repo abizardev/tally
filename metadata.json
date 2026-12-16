@@ -1,0 +1,6 @@
+{
+  "name": "Tally",
+  "description": "Personal finance tracker with dot-matrix analytics, AI receipt scanning, chat logging, budgets, bills, net worth, and local/cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

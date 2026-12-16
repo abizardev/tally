@@ -1,0 +1,274 @@
+[
+  {
+    "file": "card_id_bca_bca_everyday_card_7a60496d4110.webp",
+    "bank": "BCA",
+    "product": "Everyday Card",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_bca_platinum_mastercard_888ac96b0786.webp",
+    "bank": "BCA",
+    "product": "Platinum Mastercard",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_mandiri_mandiri_livin_everyday_1b43de0516e8.webp",
+    "bank": "Mandiri",
+    "product": "Mandiri Livin' Everyday",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_mandiri_visa_platinum_2026_7d38519ac753.webp",
+    "bank": "Mandiri",
+    "product": "Visa Platinum (2026 Design)",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_bri_britama_mastercard_c2cc7ae5b3c9.webp",
+    "bank": "BRI",
+    "product": "BritAma Debit (Mastercard)",
+    "type": "debit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_bri_platinum_mastercard_929757bf9292.webp",
+    "bank": "BRI",
+    "product": "Platinum Mastercard",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_bni_debit_gold_mastercard_213c6799227c.webp",
+    "bank": "BNI",
+    "product": "Debit Gold (Mastercard)",
+    "type": "debit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_bni_bni_visa_platinum_add11dea26e4.webp",
+    "bank": "BNI",
+    "product": "Visa Platinum",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_cimb_octo_debit_59a9ee5e0b4c.webp",
+    "bank": "CIMB Niaga",
+    "product": "Octo Debit",
+    "type": "debit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_cimb_platinum_mastercard_6d12d4cfc612.webp",
+    "bank": "CIMB Niaga",
+    "product": "Platinum Mastercard",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_permata_me_debit_fc36f93a8a99.webp",
+    "bank": "Permata",
+    "product": "ME Visa Debit Plus",
+    "type": "debit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_permata_me_credit_18349c37c970.webp",
+    "bank": "Permata",
+    "product": "ME Credit",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_danamon_debit_mastercard_66a0cec708d5.webp",
+    "bank": "Danamon",
+    "product": "Debit (Mastercard)",
+    "type": "debit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_danamon_jcb_precious_5a5f0d4346d6.webp",
+    "bank": "Danamon",
+    "product": "JCB Precious",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_btn_debit_gpn_ad38330a99bb.webp",
+    "bank": "BTN",
+    "product": "Debit GPN",
+    "type": "debit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_btn_bri_btn_platinum_visa_credit_d6024e8b4332.webp",
+    "bank": "BTN",
+    "product": "BRI BTN Platinum Visa",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_bsi_debit_visa_gold_ee8959158e96.webp",
+    "bank": "BSI",
+    "product": "Debit Visa Gold",
+    "type": "debit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_bsi_hasanah_gold_b81c65d4c4d0.webp",
+    "bank": "BSI",
+    "product": "Hasanah Card Gold Mastercard",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_mega_visa_platinum_debit_64ec7fee5f6c.webp",
+    "bank": "Mega",
+    "product": "Debit Platinum",
+    "type": "debit_card",
+    "category": "bank_utama",
+    "tier": "debit"
+  },
+  {
+    "file": "card_id_mega_platinum_a92723430a8c.webp",
+    "bank": "Mega",
+    "product": "Platinum Visa",
+    "type": "credit_card",
+    "category": "bank_utama",
+    "tier": "kredit"
+  },
+  {
+    "file": "card_id_ocbc_nyala_debit_0efdb4ca477e.webp",
+    "bank": "OCBC",
+    "product": "Nyala Global Debit",
+    "type": "debit_card",
+    "category": "bank_lain"
+  },
+  {
+    "file": "card_id_panin_debit_mastercard_47919a9ce4a5.webp",
+    "bank": "PaninBank",
+    "product": "DebitPanin Mastercard",
+    "type": "debit_card",
+    "category": "bank_lain"
+  },
+  {
+    "file": "card_id_maybank_debit_mastercard_44491ba20933.webp",
+    "bank": "Maybank",
+    "product": "Debit (Mastercard)",
+    "type": "debit_card",
+    "category": "bank_lain"
+  },
+  {
+    "file": "card_id_uob_one_debit_325206495467.webp",
+    "bank": "UOB",
+    "product": "One Debit (Visa)",
+    "type": "debit_card",
+    "category": "bank_lain"
+  },
+  {
+    "file": "card_id_gopay_custom_bee70dce47c1.webp",
+    "bank": "GoPay",
+    "product": "E-Wallet (Custom Art)",
+    "type": "debit_card",
+    "category": "ewallet"
+  },
+  {
+    "file": "card_id_ovo_custom_01a4545e389e.webp",
+    "bank": "OVO",
+    "product": "E-Wallet (Custom Art)",
+    "type": "debit_card",
+    "category": "ewallet"
+  },
+  {
+    "file": "card_id_dana_custom_4506ac6d6929.webp",
+    "bank": "DANA",
+    "product": "E-Wallet (Custom Art)",
+    "type": "debit_card",
+    "category": "ewallet"
+  },
+  {
+    "file": "card_id_shopeepay_custom_a1e7ab06f943.webp",
+    "bank": "ShopeePay",
+    "product": "E-Wallet (Custom Art)",
+    "type": "debit_card",
+    "category": "ewallet"
+  },
+  {
+    "file": "card_id_linkaja_custom_b0c7153f4818.webp",
+    "bank": "LinkAja",
+    "product": "E-Wallet (Custom Art)",
+    "type": "debit_card",
+    "category": "ewallet"
+  },
+  {
+    "file": "card_id_kredivo_custom_d0c041a0cb2b.webp",
+    "bank": "Kredivo",
+    "product": "PayLater (Custom Art)",
+    "type": "paylater",
+    "category": "paylater"
+  },
+  {
+    "file": "card_id_spaylater_custom_e00ffa21b449.webp",
+    "bank": "Shopee",
+    "product": "SPayLater (Custom Art)",
+    "type": "paylater",
+    "category": "paylater"
+  },
+  {
+    "file": "card_id_gopay_later_custom_481e3c8b7914.webp",
+    "bank": "GoPay",
+    "product": "GoPay Later (Custom Art)",
+    "type": "paylater",
+    "category": "paylater"
+  },
+  {
+    "file": "card_id_jago_debit_cc752c6a703a.webp",
+    "bank": "Jago",
+    "product": "Debit",
+    "type": "debit_card",
+    "category": "bank_digital"
+  },
+  {
+    "file": "card_id_jenius_debit_450a3db2cb33.webp",
+    "bank": "Jenius",
+    "product": "Debit",
+    "type": "debit_card",
+    "category": "bank_digital"
+  },
+  {
+    "file": "card_id_blu_debit_regular_9e864b020472.webp",
+    "bank": "blu",
+    "product": "bluDebit Card",
+    "type": "debit_card",
+    "category": "bank_digital"
+  },
+  {
+    "file": "card_id_seabank_debit_325f2707e95e.webp",
+    "bank": "SeaBank",
+    "product": "Debit",
+    "type": "debit_card",
+    "category": "bank_digital"
+  }
+]

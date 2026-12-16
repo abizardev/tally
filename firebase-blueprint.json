@@ -1,0 +1,203 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User financial profile and budget preferences",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "displayName": { "type": "string" },
+        "currencyCode": { "type": "string" },
+        "partnerCode": { "type": "string" },
+        "linkedPartnerCode": { "type": "string" },
+        "monthlyBudget": { "type": "number" },
+        "dailySpendLimit": { "type": "number" },
+        "onboardingCompleted": { "type": "boolean" },
+        "virtualCardActive": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "displayName", "currencyCode", "monthlyBudget", "dailySpendLimit", "onboardingCompleted", "virtualCardActive", "createdAt", "updatedAt"]
+    },
+    "Wallet": {
+      "title": "Wallet",
+      "description": "User card, bank, e-wallet, pay-later, or cash account",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "walletType": { "type": "string", "enum": ["DEBIT", "CREDIT", "EWALLET", "PAYLATER", "CASH"] },
+        "lastFour": { "type": "string" },
+        "balance": { "type": "number" },
+        "creditLimit": { "type": "number" },
+        "cardArtId": { "type": "string" },
+        "virtualCard": { "type": "boolean" },
+        "active": { "type": "boolean" },
+        "hiddenInTotal": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "walletType", "lastFour", "balance", "creditLimit", "virtualCard", "active", "hiddenInTotal", "createdAt", "updatedAt"]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Expense or income category with optional monthly budget cap",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "kind": { "type": "string", "enum": ["EXPENSE", "INCOME"] },
+        "iconKey": { "type": "string" },
+        "monthlyLimit": { "type": "number" },
+        "builtIn": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "kind", "iconKey", "monthlyLimit", "builtIn", "createdAt", "updatedAt"]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "Financial transaction including expense, income, transfer, or reimbursement",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "txType": { "type": "string", "enum": ["EXPENSE", "INCOME", "TRANSFER", "REIMBURSEMENT"] },
+        "amount": { "type": "number" },
+        "adminFee": { "type": "number" },
+        "categoryName": { "type": "string" },
+        "walletId": { "type": "string" },
+        "targetWalletId": { "type": "string" },
+        "note": { "type": "string" },
+        "timestampMillis": { "type": "integer" },
+        "reimbursementStatus": { "type": "string", "enum": ["NONE", "PENDING", "REIMBURSED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "txType", "amount", "adminFee", "categoryName", "walletId", "timestampMillis", "reimbursementStatus", "createdAt", "updatedAt"]
+    },
+    "Bill": {
+      "title": "Bill",
+      "description": "Recurring bill and due-date tracking record",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "amount": { "type": "number" },
+        "dueDay": { "type": "integer" },
+        "frequency": { "type": "string", "enum": ["MONTHLY", "WEEKLY", "YEARLY"] },
+        "categoryName": { "type": "string" },
+        "walletId": { "type": "string" },
+        "reminderEnabled": { "type": "boolean" },
+        "autopay": { "type": "boolean" },
+        "lastPaidEpochMonth": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "amount", "dueDay", "frequency", "categoryName", "walletId", "reminderEnabled", "autopay", "lastPaidEpochMonth", "createdAt", "updatedAt"]
+    },
+    "Goal": {
+      "title": "Goal",
+      "description": "Savings goal target and progress",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "targetAmount": { "type": "number" },
+        "savedAmount": { "type": "number" },
+        "targetDateLabel": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "targetAmount", "savedAmount", "targetDateLabel", "createdAt", "updatedAt"]
+    },
+    "Holding": {
+      "title": "Holding",
+      "description": "Investment portfolio position",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "symbol": { "type": "string" },
+        "name": { "type": "string" },
+        "assetClass": { "type": "string", "enum": ["STOCK", "ETF", "CRYPTO", "BOND", "GOLD"] },
+        "quantity": { "type": "number" },
+        "avgBuyPrice": { "type": "number" },
+        "currentPrice": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "symbol", "name", "assetClass", "quantity", "avgBuyPrice", "currentPrice", "createdAt", "updatedAt"]
+    },
+    "AssetEntry": {
+      "title": "AssetEntry",
+      "description": "Manual asset or liability item for net worth tracking",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "entryType": { "type": "string", "enum": ["ASSET", "LIABILITY"] },
+        "category": { "type": "string" },
+        "amount": { "type": "number" },
+        "note": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "entryType", "category", "amount", "createdAt", "updatedAt"]
+    },
+    "PartnerLink": {
+      "title": "PartnerLink",
+      "description": "Partner code lookup record for shared financial summary",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string" },
+        "partnerCode": { "type": "string" },
+        "displayName": { "type": "string" },
+        "currencyCode": { "type": "string" },
+        "monthlySpent": { "type": "number" },
+        "monthlyIncome": { "type": "number" },
+        "netWorth": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "partnerCode", "displayName", "currencyCode", "monthlySpent", "monthlyIncome", "netWorth", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User financial profile and settings"
+    },
+    "/users/{userId}/wallets/{walletId}": {
+      "schema": { "$ref": "#/entities/Wallet" },
+      "description": "User wallets and payment cards"
+    },
+    "/users/{userId}/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "User spending and income categories"
+    },
+    "/users/{userId}/transactions/{transactionId}": {
+      "schema": { "$ref": "#/entities/Transaction" },
+      "description": "User transaction ledger"
+    },
+    "/users/{userId}/bills/{billId}": {
+      "schema": { "$ref": "#/entities/Bill" },
+      "description": "User recurring bills"
+    },
+    "/users/{userId}/goals/{goalId}": {
+      "schema": { "$ref": "#/entities/Goal" },
+      "description": "User savings goals"
+    },
+    "/users/{userId}/holdings/{holdingId}": {
+      "schema": { "$ref": "#/entities/Holding" },
+      "description": "User investment holdings"
+    },
+    "/users/{userId}/assets/{assetId}": {
+      "schema": { "$ref": "#/entities/AssetEntry" },
+      "description": "User manual assets and liabilities"
+    },
+    "/partnerLinks/{partnerCode}": {
+      "schema": { "$ref": "#/entities/PartnerLink" },
+      "description": "Partner code shared financial summary"
+    }
+  }
+}
